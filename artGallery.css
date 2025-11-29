@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>KL University Student Portal - Project Versions</title>
+  <style>
+    /* Basic reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f5fb;
+      color: #222;
+    }
+
+    /* Header / Navbar */
+    header {
+      background: #1b3b73; /* KL-ish dark blue */
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .logo span {
+      color: #ffd54f; /* highlight color */
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Main container */
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 0 15px;
+    }
+
+    .page-title {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #1b3b73;
+    }
+
+    .page-subtitle {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    /* Project info */
+    .project-info {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 15px 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    }
+
+    .project-info h2 {
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+
+    .project-info p {
+      font-size: 14px;
+      margin-bottom: 5px;
+    }
+
+    .project-meta {
+      font-size: 13px;
+      color: #666;
+      margin-top: 8px;
+    }
+
+    /* Version section */
+    .version-section-title {
+      font-size: 18px;
+      margin: 20px 0 10px;
+      color: #333;
+    }
+
+    .version-tabs {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+
+    .tab {
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 13px;
+      border: 1px solid #1b3b73;
+      cursor: default; /* no JS, so looks like a static pill */
+    }
+
+    .tab.active {
+      background: #1b3b73;
+      color: #fff;
+    }
+
+    /* Version cards */
+    .versions-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 15px;
+    }
+
+    .version-card {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 15px 15px 12px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+      border-left: 4px solid #1b3b73;
+    }
+
+    .version-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .version-name {
+      font-weight: bold;
+      font-size: 15px;
+      color: #1b3b73;
+    }
+
+    .version-date {
+      font-size: 12px;
+      color: #777;
+    }
+
+    .version-desc {
+      font-size: 13px;
+      color: #444;
+      margin: 6px 0 10px;
+    }
+
+    .version-meta {
+      font-size: 12px;
+      color: #777;
+      margin-bottom: 8px;
+    }
+
+    .version-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 6px 12px;
+      font-size: 12px;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background: #1b3b73;
+      color: #fff;
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: #1b3b73;
+      border: 1px solid #1b3b73;
+    }
+
+    .btn-primary:hover,
+    .btn-outline:hover {
+      opacity: 0.9;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 30px;
+      padding: 10px 0 20px;
+      text-align: center;
+      font-size: 12px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top header / nav -->
+  <header>
+    <div class="logo">KL<span>University</span> Portal</div>
+    <nav>
+      <a href="#">Dashboard</a>
+      <a href="#">Projects</a>
+      <a href="#">Profile</a>
+      <a href="#">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Page content -->
+  <div class="container">
+    <h1 class="page-title">Project Version Management</h1>
+    <p class="page-subtitle">
+      View and manage different versions of your project submitted to the KL University student portal.
+    </p>
+
+    <!-- Project Info -->
+    <section class="project-info">
+      <h2>Project: Online Student Portal</h2>
+      <p><strong>Course:</strong> Web Technologies</p>
+      <p><strong>Team Members:</strong> Student 1, Student 2, Student 3</p>
+      <p><strong>Guide:</strong> Prof. XYZ</p>
+      <p class="project-meta">
+        Note: Always upload the latest stable version and keep a short description for each update.
+      </p>
+    </section>
+
+    <!-- Version Tabs (static) -->
+    <div class="version-section-title">Project Versions</div>
+    <div class="version-tabs">
+      <div class="tab active">Current Version</div>
+      <div class="tab">Previous Versions</div>
+    </div>
+
+    <!-- Versions list -->
+    <div class="versions-grid">
+      <!-- Version 1 (latest) -->
+      <div class="version-card">
+        <div class="version-header">
+          <div class="version-name">v1.2.0 (Latest)</div>
+          <div class="version-date">Uploaded: 25 Nov 2025</div>
+        </div>
+        <p class="version-desc">
+          Added student profile editing, improved dashboard UI, and fixed login validation bugs.
+        </p>
+        <p class="version-meta">
+          File: <strong>student-portal-v1.2.0.zip</strong> | Size: 2.4 MB
+        </p>
+        <div class="version-actions">
+          <a href="#" class="btn btn-primary">View / Download</a>
+          <a href="#" class="btn btn-outline">View Changelog</a>
+        </div>
+      </div>
+
+      <!-- Version 2 -->
+      <div class="version-card">
+        <div class="version-header">
+          <div class="version-name">v1.1.0</div>
+          <div class="version-date">Uploaded: 18 Nov 2025</div>
+        </div>
+        <p class="version-desc">
+          Added project version page and basic announcements section on the dashboard.
+        </p>
+        <p class="version-meta">
+          File: <strong>student-portal-v1.1.0.zip</strong> | Size: 2.1 MB
+        </p>
+        <div class="version-actions">
+          <a href="#" class="btn btn-primary">View / Download</a>
+          <a href="#" class="btn btn-outline">View Changelog</a>
+        </div>
+      </div>
+
+      <!-- Version 3 -->
+      <div class="version-card">
+        <div class="version-header">
+          <div class="version-name">v1.0.0</div>
+          <div class="version-date">Uploaded: 10 Nov 2025</div>
+        </div>
+        <p class="version-desc">
+          Initial version with student login, basic dashboard, and course details view.
+        </p>
+        <p class="version-meta">
+          File: <strong>student-portal-v1.0.0.zip</strong> | Size: 1.8 MB
+        </p>
+        <div class="version-actions">
+          <a href="#" class="btn btn-primary">View / Download</a>
+          <a href="#" class="btn btn-outline">View Changelog</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2025 KL University Student Portal &middot; Project Version Management
+    </footer>
+  </div>
+</body>
+</html>
